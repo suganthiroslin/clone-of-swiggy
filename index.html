@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Swiggy Clone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Swiggy</div>
+
+    <div class="location" id="location">
+        📍 Chennai
+    </div>
+
+    <div class="nav-links">
+        <a href="#">Search</a>
+        <a href="#">Offers</a>
+        <a href="#">Sign In</a>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Order food online</h1>
+    <input type="text" id="searchInput" placeholder="Search restaurants or dishes">
+</section>
+
+<!-- FILTER -->
+<div class="filter">
+    <button onclick="filterByRating(4.2)">⭐ Rating 4.2+</button>
+    <button onclick="showAll()">Show All</button>
+</div>
+
+<!-- RESTAURANTS -->
+<section class="restaurants">
+    <h2>Top restaurants near you</h2>
+
+    <div class="cards">
+
+        <div class="card" data-name="buhari hotel" data-rating="4.3">
+            <img src="https://source.unsplash.com/400x300/?biryani">
+            <div class="card-content">
+                <h3>Buhari Hotel</h3>
+                <p>Biryani, South Indian</p>
+                <span>⭐ 4.3 • 30 mins</span>
+            </div>
+        </div>
+
+        <div class="card" data-name="pizza hut" data-rating="4.1">
+            <img src="https://source.unsplash.com/400x300/?pizza">
+            <div class="card-content">
+                <h3>Pizza Hut</h3>
+                <p>Pizza, Fast Food</p>
+                <span>⭐ 4.1 • 25 mins</span>
+            </div>
+        </div>
+
+        <div class="card" data-name="ss hyderabad" data-rating="4.4">
+            <img src="https://source.unsplash.com/400x300/?biryani,food">
+            <div class="card-content">
+                <h3>SS Hyderabad</h3>
+                <p>Biryani, Chinese</p>
+                <span>⭐ 4.4 • 35 mins</span>
+            </div>
+        </div>
+
+        <div class="card" data-name="dominos" data-rating="4.0">
+            <img src="https://source.unsplash.com/400x300/?burger">
+            <div class="card-content">
+                <h3>Domino's</h3>
+                <p>Pizza, Snacks</p>
+                <span>⭐ 4.0 • 20 mins</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
